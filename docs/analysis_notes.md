@@ -62,3 +62,7 @@ These parameters should be adjusted according to species, tissue source, sequenc
 For human data, mitochondrial genes usually start with MT-.
 
 For mouse data, mitochondrial genes usually start with mt-.
+
+## Revision history
+
+- Revision 1: updated the mitochondrial filtering threshold in `scripts/02_qc_cluster_marker.R` from `percent.mt < 15` to `percent.mt < 10` and kept the parameter record in sync.
